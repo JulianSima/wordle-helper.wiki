@@ -1,4 +1,4 @@
-## Get word
+## getWord
 **GET** /dictionary/:language/:word
 
 ### Parameters
@@ -8,14 +8,27 @@
 | word (String) | The word name |
 
 ### Responses
-| Code | Description |
-| --------------- | --------------- |
-| 200 | OK `{"id": "asdf1", "name": "Tree", "definition": "A tree is a..."}` |
-| 401 | Unauthorized |
-| 403 | Forbidden |
-| 404 | Not Found |
+<table>
+<th> Code </th><th> Description </th>
+<tr>
+<td> 200 </td>
+<td>
+OK
+<pre lang="json">
+{
+   "id": "asdf1", 
+   "name": "Tree",
+   "definition": "A tree is a..."
+}
+</pre>
+</td>
+</tr>
+<tr> <td> 401 </td> <td> Unauthorized </td> </tr>
+<tr> <td> 403 </td> <td> Forbidden </td> </tr>
+<tr> <td> 404 </td> <td> Not Found </td> </tr>
+</table>
 
-## Get words by name
+## getWordsByName
 **GET** /dictionary/:language/search
 
 ### Parameters
@@ -25,9 +38,26 @@
 | wordName (String) | Request parameter to search by name |
 
 ### Responses
-| Code | Description |
-| --------------- | --------------- |
-| 200 | OK `{"words": ["id": "asdf1", "name": "Tree", "definition": "A tree is a..."]}` |
-| 401 | Unauthorized |
-| 403 | Forbidden |
-| 404 | Not Found |
+<table>
+<th> Code </th><th> Description </th>
+<tr>
+<td> 200 </td>
+<td>
+OK
+<pre lang="json">
+{
+   "words": [
+      {
+         "id": "asdf1",
+         "name": "Tree", 
+         "definition": "A tree is a..."
+      }
+   ]
+}
+</pre>
+</td>
+</tr>
+<tr> <td> 401 </td> <td> Unauthorized </td> </tr>
+<tr> <td> 403 </td> <td> Forbidden </td> </tr>
+<tr> <td> 404 </td> <td> Not Found </td> </tr>
+</table>
