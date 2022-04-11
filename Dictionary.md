@@ -14,3 +14,19 @@
 | 401 | Unauthorized |
 | 403 | Forbidden |
 | 404 | Not Found |
+
+## Get words by name
+**GET** /dictionary/:language/search
+
+### Parameters
+| Name | Description |
+| --------------- | --------------- |
+| language (String) | The language of the dictionary |
+
+### Responses
+| Code | Description |
+| --------------- | --------------- |
+| 200 | OK `{"words": ["id": "asdf1", "name": "Tree", "definition": "A tree is a..."]}` |
+| 401 | Unauthorized |
+| 403 | Forbidden |
+| 404 | Not Found |
