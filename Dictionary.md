@@ -22,6 +22,7 @@
 | Name | Description |
 | --------------- | --------------- |
 | language (String) | The language of the dictionary |
+| wordName (String) | Request parameter to search by name |
 
 ### Responses
 | Code | Description |
