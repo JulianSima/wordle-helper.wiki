@@ -1,3 +1,70 @@
+## Log in
+**POST** /sessions
+
+### Body
+<pre lang="json">
+{
+    "username": "Carlos",
+    "password": "***342",
+}
+</pre>
+
+### Parameters
+| Name | Description |
+| --------------- | --------------- |
+| - | - |
+
+### Uses
+> **_Description:_**  This endpoint will create a session and log in.
+
+### Responses
+<table>
+<th> Code </th><th> Description </th>
+<tr>
+<td> 201 </td>
+<td>
+CREATED
+<pre lang="json">
+{
+    "token": "token"
+}
+</pre>
+</pre>
+</td>
+</tr>
+<tr> <td> 401 </td> <td> Unauthorized </td> </tr>
+<tr> <td> 403 </td> <td> Forbidden </td> </tr>
+<tr> <td> 404 </td> <td> Not Found </td> </tr>
+</table>
+
+## Delete session or log out
+**DELETE** /sessions/:token
+
+### No Body
+
+### Parameters
+| Name | Description |
+| --------------- | --------------- |
+| token (Long) | The session token|
+
+### Uses
+> **_Description:_**  This endpoint deletes the session and log out.
+
+### Responses
+<table>
+<th> Code </th><th> Description </th>
+<tr>
+<td> 204 </td>
+<td>
+NO CONTENT
+</td>
+</tr>
+<tr> <td> 401 </td> <td> Unauthorized </td> </tr>
+<tr> <td> 403 </td> <td> Forbidden </td> </tr>
+<tr> <td> 404 </td> <td> Not Found </td> </tr>
+</table>
+
+
 ## Create user
 **POST** /users
 
