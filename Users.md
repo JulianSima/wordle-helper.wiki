@@ -175,3 +175,37 @@ NO CONTENT
 <tr> <td> 403 </td> <td> Forbidden </td> </tr>
 <tr> <td> 404 </td> <td> Not Found </td> </tr>
 </table>
+
+## Upload Results
+**POST** /users/:idUser/results
+
+### Body
+<pre lang="json">
+{
+    "language": "ES",
+    "score": 5,
+    "date": "2022-04-07"
+}
+</pre>
+
+### Parameters
+| Name | Description |
+| --------------- | --------------- |
+| - | - |
+
+### Uses
+> **_Description:_**  This endpoint will allow loading the results of a specific day, both for English and Spanish. Therefore only two results can be uploaded per day.
+
+### Responses
+<table>
+<th> Code </th><th> Description </th>
+<tr>
+<td> 204 </td>
+<td>
+NO CONTENT
+</td>
+</tr>
+<tr> <td> 401 </td> <td> Unauthorized </td> </tr>
+<tr> <td> 403 </td> <td> Forbidden </td> </tr>
+<tr> <td> 404 </td> <td> Not Found </td> </tr>
+</table>
