@@ -51,7 +51,7 @@ OK
 ### Body
 <pre lang="json">
 {
-    "id": 1
+    "idParticipant": 1
 }
 </pre>
 
@@ -139,7 +139,7 @@ OK
 <td> OK 
 <pre lang="json">
 {
-  "users": [
+  "leaderboard": [
        {
         "username": "Julian",
         "totalScore": 10,
