@@ -28,7 +28,7 @@ OK
 <tr> <td> 404 </td> <td> Not Found </td> </tr>
 </table>
 
-## Get all searched words
+## Get all searched Words
 **GET** /dictionary/:language/words
 
 ### Parameters
