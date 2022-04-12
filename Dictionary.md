@@ -1,4 +1,4 @@
-## getWord
+## Get Word Definition
 **GET** /dictionary/:language/:word
 
 ### Parameters
@@ -28,8 +28,8 @@ OK
 <tr> <td> 404 </td> <td> Not Found </td> </tr>
 </table>
 
-## getWordsByName
-**GET** /dictionary/:language/search
+## Get all searched words
+**GET** /dictionary/:language/words
 
 ### Parameters
 | Name | Description |
