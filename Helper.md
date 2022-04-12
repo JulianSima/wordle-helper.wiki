@@ -1,4 +1,4 @@
-## getPossibleWords
+## Get Possible Words
 **GET** /helper/words
 
 ### Parameters
