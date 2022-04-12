@@ -45,7 +45,7 @@ CREATED
 ### Parameters
 | Name | Description |
 | --------------- | --------------- |
-| token (Long) | The session token|
+| token (String) | The session token|
 
 ### Uses
 > **_Description:_**  This endpoint deletes the session and log out.
