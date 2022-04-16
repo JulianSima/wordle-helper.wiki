@@ -86,7 +86,7 @@ OK
 | Name | Description | Value |
 | --------------- | --------------- | --------------- |
 | status | tournament status | notStarted/started/finished |
-| self | tournament owner | true/false |
+| role | user's tournament's role | owner/participant|
 
 ### Uses
 > **_Description:_**  This endpoint will allow to list the existing tournaments based on the filters that are sent in the request.
