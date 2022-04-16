@@ -40,6 +40,7 @@ OK
 </pre>
 </td>
 </tr>
+<tr> <td> 400 </td> <td> Bad Request </td> </tr>
 <tr> <td> 401 </td> <td> Unauthorized </td> </tr>
 <tr> <td> 403 </td> <td> Forbidden </td> </tr>
 <tr> <td> 404 </td> <td> Not Found </td> </tr>
@@ -70,6 +71,7 @@ OK
 <table>
 <th> Code </th><th> Description </th>
 <tr> <td> 204 </td> <td> No Content </td> </tr>
+<tr> <td> 400 </td> <td> Bad Request </td> </tr>
 <tr> <td> 401 </td> <td> Unauthorized </td> </tr>
 <tr> <td> 403 </td> <td> Forbidden </td> </tr>
 <tr> <td> 404 </td> <td> Not Found </td> </tr>
