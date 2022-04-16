@@ -119,7 +119,7 @@ OK
 </table>
 
 ## Get Position Table
-**POST** /tournaments/:idTournament/leaderboard
+**GET** /tournaments/:idTournament/leaderboard
 
 ### Body
 
