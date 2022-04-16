@@ -5,7 +5,7 @@
 <pre lang="json">
 {
     "name": "Superliga",
-    "language": "ES",
+    "languages": ["ES", "EN"],
     "startDate": "2022-04-07",
     "endDate": "2022-05-07",
     "visibility": "PRIVATE"
@@ -33,7 +33,7 @@ OK
     "name": "Superliga",
     "startDate": "2022-04-07",
     "endDate": "2022-05-07",
-    "language": "ES",
+    "languages": ["ES", "EN"],
     "visibility": "PRIVATE",
     "participants": []
 }
