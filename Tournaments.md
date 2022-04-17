@@ -85,7 +85,7 @@ OK
 ### Parameters
 | Name | Description | Value |
 | --------------- | --------------- | --------------- |
-| status | tournament status | notStarted/started/finished |
+| status | tournament status | inProgress/notStarted/ended|
 | role | user's tournament's role | owner/participant|
 
 ### Uses
